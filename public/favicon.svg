@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .gm-l{display:none}
+    @media (prefers-color-scheme: light){.gm-d{display:none}.gm-l{display:inline}.gm-out{fill:#eef2fb}.gm-in{fill:#ff8a4d;stroke:#ff8a4d}}
+  </style>
+  <defs>
+    <linearGradient id="bgD" x1="8" y1="4" x2="56" y2="62" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#17264f"/><stop offset=".55" stop-color="#0a1230"/><stop offset="1" stop-color="#05091a"/></linearGradient>
+    <linearGradient id="bgL" x1="8" y1="4" x2="56" y2="62" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9eef8"/></linearGradient>
+    <radialGradient id="amb" cx="32" cy="26" r="30" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff7a45" stop-opacity=".2"/><stop offset="1" stop-color="#ff7a45" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="boxD" x1="0" y1="12" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1f3168"/><stop offset="1" stop-color="#111a40"/></linearGradient>
+    <linearGradient id="boxL" x1="0" y1="12" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f3f6fd"/><stop offset="1" stop-color="#dde5f4"/></linearGradient>
+    <linearGradient id="hot" x1="0" y1="19" x2="0" y2="45" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc993"/><stop offset=".35" stop-color="#ff8a4d"/><stop offset=".7" stop-color="#f0605a"/><stop offset="1" stop-color="#c2457a"/></linearGradient>
+    <filter id="bloom" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.2"/></filter>
+  </defs>
+  <g class="gm-d">
+    <rect width="64" height="64" rx="15" fill="url(#bgD)"/>
+    <rect width="64" height="64" rx="15" fill="url(#amb)"/>
+    <path d="M15 1h34a14 14 0 0 1 14 14v6C44 27 20 27 1 21v-6A14 14 0 0 1 15 1z" fill="url(#sheen)"/>
+    <rect x=".5" y=".5" width="63" height="63" rx="14.5" fill="none" stroke="#fff" stroke-opacity=".14"/>
+    <rect x="12" y="11" width="40" height="42" rx="10" fill="url(#boxD)" stroke="#fff" stroke-opacity=".34" stroke-width="1.4"/>
+  </g>
+  <g class="gm-l">
+    <rect width="64" height="64" rx="15" fill="url(#bgL)"/>
+    <rect width="64" height="64" rx="15" fill="url(#amb)" opacity=".7"/>
+    <rect x=".5" y=".5" width="63" height="63" rx="14.5" fill="none" stroke="#0a0f1f" stroke-opacity=".12"/>
+    <rect x="12" y="11" width="40" height="42" rx="10" fill="url(#boxL)" stroke="#0a0f1f" stroke-opacity=".18" stroke-width="1.4"/>
+  </g>
+  <path d="M19 19 H40.7 A4.33 4.33 0 0 1 40.7 27.67 H23.3 A4.33 4.33 0 0 0 23.3 36.33 H40.7 A4.33 4.33 0 0 1 40.7 45 H19" fill="none" stroke="url(#hot)" stroke-width="5" stroke-linecap="round" opacity=".55" filter="url(#bloom)"/>
+  <path d="M19 19 H40.7 A4.33 4.33 0 0 1 40.7 27.67 H23.3 A4.33 4.33 0 0 0 23.3 36.33 H40.7 A4.33 4.33 0 0 1 40.7 45 H19" fill="none" stroke="url(#hot)" stroke-width="4.2" stroke-linecap="round"/>
+  <circle cx="19" cy="19" r="4.2" fill="#ffd9b0" stroke="#ffd9b0" stroke-width="1.6" class="gm-in"/>
+  <circle cx="19" cy="45" r="4.2" fill="#111a40" stroke="#c2457a" stroke-width="2" class="gm-out"/>
+</svg>

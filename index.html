@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GeoMind: AI agents for geothermal heating and cooling plants</title>
+    <meta
+      name="description"
+      content="GeoMind designs geothermal heating and cooling plants with AI agents and checks every design with the GEMINI digital twin."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var t = localStorage.getItem('gm-theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+        if (localStorage.getItem('gm-motion') === 'off') document.documentElement.dataset.motion = 'off';
+      } catch (e) {}
+    </script>
+    <link rel="icon" href="/favicon.svg?v=hx3" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
