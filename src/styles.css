@@ -6202,9 +6202,6 @@ button.module {
 :root[data-theme='light'] .gm-logo .gm-d {
   display: none;
 }
-:root[data-theme='light'] .gm-logo .gm-out {
-  fill: #eef2fb;
-}
 :root[data-theme='light'] .gm-logo .gm-in {
   fill: #ff8a4d;
   stroke: #ff8a4d;
@@ -6215,9 +6212,6 @@ button.module {
   }
   :root:not([data-theme='dark']) .gm-logo .gm-d {
     display: none;
-  }
-  :root:not([data-theme='dark']) .gm-logo .gm-out {
-    fill: #eef2fb;
   }
   :root:not([data-theme='dark']) .gm-logo .gm-in {
     fill: #ff8a4d;

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <style>
     .gm-l{display:none}
-    @media (prefers-color-scheme: light){.gm-d{display:none}.gm-l{display:inline}.gm-out{fill:#eef2fb}.gm-in{fill:#ff8a4d;stroke:#ff8a4d}}
+    @media (prefers-color-scheme: light){.gm-d{display:none}.gm-l{display:inline}.gm-in{fill:#ff8a4d;stroke:#ff8a4d}}
   </style>
   <defs>
     <linearGradient id="bgD" x1="8" y1="4" x2="56" y2="62" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#17264f"/><stop offset=".55" stop-color="#0a1230"/><stop offset="1" stop-color="#05091a"/></linearGradient>
@@ -29,5 +29,5 @@
   <path d="M19 19 H40.7 A4.33 4.33 0 0 1 40.7 27.67 H23.3 A4.33 4.33 0 0 0 23.3 36.33 H40.7 A4.33 4.33 0 0 1 40.7 45 H19" fill="none" stroke="url(#hot)" stroke-width="5" stroke-linecap="round" opacity=".55" filter="url(#bloom)"/>
   <path d="M19 19 H40.7 A4.33 4.33 0 0 1 40.7 27.67 H23.3 A4.33 4.33 0 0 0 23.3 36.33 H40.7 A4.33 4.33 0 0 1 40.7 45 H19" fill="none" stroke="url(#hot)" stroke-width="4.2" stroke-linecap="round"/>
   <circle cx="19" cy="19" r="4.2" fill="#ffd9b0" stroke="#ffd9b0" stroke-width="1.6" class="gm-in"/>
-  <circle cx="19" cy="45" r="4.2" fill="#111a40" stroke="#c2457a" stroke-width="2" class="gm-out"/>
+  <circle cx="19" cy="45" r="4.2" fill="#c2457a" stroke="#c2457a" stroke-width="2" class="gm-out"/>
 </svg>
